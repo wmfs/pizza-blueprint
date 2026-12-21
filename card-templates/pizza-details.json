@@ -34,21 +34,21 @@
       "items": [
         {
           "type": "Tag",
-          "colour": "attention",
+          "color": "attention",
           "text": "Order Cancelled",
           "spacing": "small",
           "showWhen": "data.status === 'CANCELLED'"
         },
         {
           "type": "Tag",
-          "colour": "warning",
+          "color": "warning",
           "text": "Order Pending",
           "spacing": "small",
           "showWhen": "data.status === 'PENDING'"
         },
         {
           "type": "Tag",
-          "colour": "good",
+          "color": "good",
           "text": "Order Complete",
           "spacing": "small",
           "showWhen": "data.status === 'COMPLETE'"
@@ -75,7 +75,7 @@
         },
         {
           "type": "Tag",
-          "colour": "accent",
+          "color": "accent",
           "text": "To be {{data.deliveryOrCollection === 'COLLECT' ? 'Collected' : 'Delivered' }}",
           "spacing": "small"
         }
