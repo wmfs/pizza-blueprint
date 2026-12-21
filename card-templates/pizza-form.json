@@ -28,8 +28,9 @@
           "text": "Your Details"
         },
         {
-          "type": "Input.Name",
+          "type": "Input.Text",
           "title": "Your name",
+          "autocomplete": "name",
           "id": "name",
           "validation": {
             "maxLength": 50,
@@ -37,8 +38,11 @@
           }
         },
         {
-          "type": "Input.TelephoneNumber",
-          "id": "phoneNumber"
+          "type": "Input.Text",
+          "style": "tel",
+          "id": "phoneNumber",
+          "title": "Phone number",
+          "autocomplete": "tel"
         },
         {
           "type": "Input.ChoiceSet",
