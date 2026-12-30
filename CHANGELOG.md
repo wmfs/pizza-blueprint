@@ -1,3 +1,13 @@
+## [1.13.0](https://github.com/wmfs/pizza-blueprint/compare/v1.12.0...v1.13.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34883] Input.Text style (tel, email), autocomplete and character count; merge Input.Email, TelephoneNumber and Name ([#275](https://github.com/wmfs/pizza-blueprint/issues/275)) ([ff88499](https://github.com/wmfs/pizza-blueprint/commit/ff884999b3b55c98dcbd98c2d7720bfdf89e1322))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#276](https://github.com/wmfs/pizza-blueprint/issues/276)) ([db01381](https://github.com/wmfs/pizza-blueprint/commit/db01381d2516e3b960b2eb172baa603185611f15))
+
 ## [1.12.0](https://github.com/wmfs/pizza-blueprint/compare/v1.11.1...v1.12.0) (2026-12-21)
 
 ### New Feature(s) :rocket:
