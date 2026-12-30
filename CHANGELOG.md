@@ -1,3 +1,29 @@
+## [1.12.0](https://github.com/wmfs/pizza-blueprint/compare/v1.11.1...v1.12.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-34765] Chip → Tag and TagGroup, and Icon size and altText ([#274](https://github.com/wmfs/pizza-blueprint/issues/274)) ([b289798](https://github.com/wmfs/pizza-blueprint/commit/b2897987e5faa1718976f4a9c46d5a31a4dcc1f4))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** fix conventionalcommit versions [sc-34125] ([394600e](https://github.com/wmfs/pizza-blueprint/commit/394600e73835dbf52e8bf8b7ff13379c81e63022))
+* **deps-dev:** update dependency conventional-changelog-conventionalcommits to v10.4.0 ([#261](https://github.com/wmfs/pizza-blueprint/issues/261)) ([5fc05e4](https://github.com/wmfs/pizza-blueprint/commit/5fc05e431769fc54ae552011a4bd1478a3a72242))
+* **deps-dev:** update dependency conventional-changelog-conventionalcommits to v10.4.1 ([#266](https://github.com/wmfs/pizza-blueprint/issues/266)) ([89c4aee](https://github.com/wmfs/pizza-blueprint/commit/89c4aee01e134258133dd3e6de021e19a01eb267))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#271](https://github.com/wmfs/pizza-blueprint/issues/271)) ([1de8f44](https://github.com/wmfs/pizza-blueprint/commit/1de8f44d88f15dee409214e7964fde4c03de87c1))
+* **deps-dev:** update dependency mocha to v12 ([#262](https://github.com/wmfs/pizza-blueprint/issues/262)) ([ab02a71](https://github.com/wmfs/pizza-blueprint/commit/ab02a71ab3b8efeab3003d622239174b24c9cd29))
+* **deps-dev:** update dependency mocha to v12.0.1 ([#263](https://github.com/wmfs/pizza-blueprint/issues/263)) ([d772427](https://github.com/wmfs/pizza-blueprint/commit/d77242784e959b796e6d9d9f64b064e68cf05223))
+* **deps-dev:** update dependency mocha to v12.0.2 ([#264](https://github.com/wmfs/pizza-blueprint/issues/264)) ([72837f0](https://github.com/wmfs/pizza-blueprint/commit/72837f0184331602e69ac8da8e2093d1cd5bfced))
+* **deps-dev:** update dependency mocha to v12.0.3 ([#265](https://github.com/wmfs/pizza-blueprint/issues/265)) ([57f91e0](https://github.com/wmfs/pizza-blueprint/commit/57f91e0c06844270c48ea07e1ce089e71b397969))
+* **deps-dev:** update dependency semantic-release to v26 ([#272](https://github.com/wmfs/pizza-blueprint/issues/272)) ([20e2ae4](https://github.com/wmfs/pizza-blueprint/commit/20e2ae41744e7b5b396d4a85863e9058a38cbfa0))
+* **deps-dev:** update devdependencies (non-major) ([#273](https://github.com/wmfs/pizza-blueprint/issues/273)) ([0900693](https://github.com/wmfs/pizza-blueprint/commit/09006930f54cd0d7a2214e48bab343197a9c9452))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([920710a](https://github.com/wmfs/pizza-blueprint/commit/920710afe2dce8bfc33d1002e78668aee9b4d420))
+* use github-app-token orb for release token [sc-34101] ([#268](https://github.com/wmfs/pizza-blueprint/issues/268)) ([4da1749](https://github.com/wmfs/pizza-blueprint/commit/4da1749edb760bd5a978792f9a5d071a3a01bd1f))
+* use shared renovate preset [sc-34117] ([#267](https://github.com/wmfs/pizza-blueprint/issues/267)) ([82b53ba](https://github.com/wmfs/pizza-blueprint/commit/82b53ba921619618ac10a76926096e22ff211489))
+* use wmfs/tymly-ci@1 [sc-34622] ([#270](https://github.com/wmfs/pizza-blueprint/issues/270)) ([aebf6ee](https://github.com/wmfs/pizza-blueprint/commit/aebf6eeebd744d7d0522c3c2a854575c9fb01ae8))
+
 ## [1.11.1](https://github.com/wmfs/pizza-blueprint/compare/v1.11.0...v1.11.1) (2026-08-12)
 
 ## [1.11.0](https://github.com/wmfs/pizza-blueprint/compare/v1.10.0...v1.11.0) (2025-10-21)

@@ -33,21 +33,21 @@
       "title": "Customer Details",
       "items": [
         {
-          "type": "Chip",
+          "type": "Tag",
           "color": "attention",
           "text": "Order Cancelled",
           "spacing": "small",
           "showWhen": "data.status === 'CANCELLED'"
         },
         {
-          "type": "Chip",
+          "type": "Tag",
           "color": "warning",
           "text": "Order Pending",
           "spacing": "small",
           "showWhen": "data.status === 'PENDING'"
         },
         {
-          "type": "Chip",
+          "type": "Tag",
           "color": "good",
           "text": "Order Complete",
           "spacing": "small",
@@ -74,7 +74,7 @@
           ]
         },
         {
-          "type": "Chip",
+          "type": "Tag",
           "color": "accent",
           "text": "To be {{data.deliveryOrCollection === 'COLLECT' ? 'Collected' : 'Delivered' }}",
           "spacing": "small"
